@@ -46,7 +46,7 @@ cp -r .agents/skills/aws-knowledge-mcp ~/.agents/skills/
 
 ## 使い方
 
-Skill が有効な状態で、Cursor Agent に AWS 関連の依頼を出します。例:
+Skill が有効な状態で、AI Agent に AWS 関連の依頼を出します。例:
 
 - 「CloudFront で〇〇はできるか教えて」
 - 「ALB のタイムアウト上限は？」
